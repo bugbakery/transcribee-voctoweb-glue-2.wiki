@@ -34,11 +34,12 @@ You do not need to care too much about line breaks. We split long-ish lines to m
 ## Speaker Names
 
 > [!NOTE]
-> Currently we always show the first name of the speaker. This might change in the future, but you should wrap non-names like "Audience" in asterisks (`*`), so we can add special handling when exporting the subtitles (e.g. `*Audience Member*`).
+> Currently we always use the first name of the speaker. This might change in the future. You should wrap non-names like `Audience` in asterisks (`*`), so we can do special handling when exporting the subtitles (e.g. `*Audience Member*`).
 
 Be sure to set the correct speakers in the sidebar. In the published subtitles we automatically show the speaker name every time it changes. Automatic speaker detection should help you to identify which paragraphs were said by one person but the quality highly depends on the specific talk. Renaming a speaker is the fastest way to get all paragraphs that were attributed to one speaker to have the right name. 
 
-If the name of a speaker is not known describe it by it's role or use what they were referred to (e.g. "Herald", "Microphone 1").
+If the name of a speaker is not known, describe it by it's role or use what they were referred to (e.g. "Herald", "Signal Angel" or "Microphone 1"). Remember to wrap non-names in asterisks.
+
 
 ## Sounds
 
