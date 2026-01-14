@@ -1,1 +1,63 @@
-Dummy
+> [!NOTE]
+> This document is subject to change. So it's a good idea to check it again before you start a subtitling session.
+
+> [!WARNING]  
+> **Known Issues:**
+> - There is no way to edit timing information at the moment
+> - Adding paragraphs of new text in most cases won't be shown in the subtitles since the timing is derived from the previous cursor position and will overlap with the previous paragraph (we're workin on fixing this while publishing)
+> - **Do not copy and paste text**, since timing information is currently copied as well
+
+
+At the moment, the process looks like this:
+
+1. The glue code creates an entry for every talk uploaded to the congress event on media.ccc.de (state: new)
+2. A [transcribee](https://github.com/bugbakery/transcribee) document is automatically created for every talk (state: preparing)
+3. transcribee creates a draft transcription
+4. You go to https://subtitles.bugbakery.org and claim a talk with the state "needs correction" or "partially corrected"
+5. You correct the draft in transcribee using the "Open Editor" button
+6. When you want to stop correcting, you click "Finish work" and
+    - enter the time up to which the transcript is corrected (MM:SS or HH:MM:SS) and click "Ok"
+    - or choose "Until the end" when the correction of the whole talk is finished (state: done)
+7. When the whole talk, you can hit "Publish"
+
+If you want to fix a mistake in already published subtitles, you start with step 4 and claim a talk with the state "done".
+
+
+## Line breaks / Paragraphs
+
+You do not need to care too much about line breaks. We generally show one line at a time but split long-ish lines to multiple easy-to-read cues. Most of the time, it's a good idea to have one sentence per line.
+
+
+## Speaker Names
+
+> [!NOTE]
+> Currently we always show the first name of the speaker. This might change in the future, but you should wrap non-names like "Audience" in asterisks (`*`), so we can add special handling when exporting the subtitles (e.g. `*Audience Member*`).
+
+Be sure to set the correct speakers in the sidebar. In the published subtitles we automatically show the speaker name every time it changes. Automatic speaker detection should help you to identify which paragraphs were said by one person but the quality highly depends on the specific talk. Renaming a speaker is the fastest way to get all paragraphs that were attributed to one speaker to have the right name. 
+
+If the name of a speaker is not known describe it by it's role or use what they were referred to (e.g. "Herald", "Microphone 1").
+
+## Sounds
+
+Sounds should be wrapped with asterisks (`*`).
+
+Examples: 
+
+```
+*applause*
+*laughing*
+*loud laughing*
+*boo*
+*disquietness*
+*phone ringing*
+```
+
+
+## Bloopers
+
+You don't have to add every verbal error to the transcript. If it adds to the content, it should be included. This for example is the case when the audience or another speaker reacts to it or if it seems intentional. If you are not sure, include it.
+
+
+## Misc
+
+If you are wondering how to transcribe a special situation, think about how you can make it comprehensible to someone without hearing. When for example the audio cuts out, write that down wrapped in asterisks (`*sound cuts out*`). Then, when a technician announces the reason for the issues to the audience or the stream, create a speaker "Technician" and write down their announcement. 
