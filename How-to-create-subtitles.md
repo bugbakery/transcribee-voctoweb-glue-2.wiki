@@ -1,7 +1,7 @@
-> [!NOTE]
+> [!WARNING]
 > This document is subject to change. So it's a good idea to check it again before you start a subtitling session.
 
-> [!WARNING]  
+> [!NOTE]  
 > **Known Issues:**
 > - There is no way to edit timing information at the moment
 > - Adding paragraphs of new text in most cases won't be shown in the subtitles since the timing is derived from the previous cursor position and will overlap with the previous paragraph (we're workin on fixing this while publishing)
@@ -10,22 +10,25 @@
 
 At the moment, the process looks like this:
 
-1. The glue code creates an entry for every talk uploaded to the congress event on media.ccc.de (state: new)
-2. A [transcribee](https://github.com/bugbakery/transcribee) document is automatically created for every talk (state: preparing)
+1. The glue code creates an entry for every talk uploaded to the congress event on media.ccc.de (state: `new`)
+2. A [transcribee](https://github.com/bugbakery/transcribee) document is automatically created for every talk (state: `preparing`)
 3. transcribee creates a draft transcription
-4. You go to https://subtitles.bugbakery.org and claim a talk with the state "needs correction" or "partially corrected"
-5. You correct the draft in transcribee using the "Open Editor" button
+4. You go to https://subtitles.bugbakery.org and claim a talk with the state `needs correction` or `partially corrected`
+5. You correct the draft in transcribee using the `Open Editor` button
 6. When you want to stop correcting, you click "Finish work" and
-    - enter the time up to which the transcript is corrected (MM:SS or HH:MM:SS) and click "Ok"
-    - or choose "Until the end" when the correction of the whole talk is finished (state: done)
-7. When the whole talk, you can hit "Publish"
+    - enter the time up to which the transcript is corrected (MM:SS or HH:MM:SS) and click `Ok`
+    - or choose `Until the end` when the correction of the whole talk is finished (state: done)
+7. When the whole talk, you can hit `Publish`
 
-If you want to fix a mistake in already published subtitles, you start with step 4 and claim a talk with the state "done".
+If you want to fix a mistake in already published subtitles, you start with step 4 and claim a talk with the state `done`.
 
 
 ## Line breaks / Paragraphs
 
-You do not need to care too much about line breaks. We generally show one line at a time but split long-ish lines to multiple easy-to-read cues. Most of the time, it's a good idea to have one sentence per line.
+> [!NOTE]
+> At the moment there is no way to add a forced line break that will appear in the exported subtitles.
+
+You do not need to care too much about line breaks. We split long-ish lines to multiple easy-to-read cues. Short lines will be merged if they fit in a single cue. We generally try to prevent unnecessary cuts. Most of the time, it's a good idea to have one sentence per line.
 
 
 ## Speaker Names
@@ -56,6 +59,16 @@ Examples:
 ## Bloopers
 
 You don't have to add every verbal error to the transcript. If it adds to the content, it should be included. This for example is the case when the audience or another speaker reacts to it or if it seems intentional. If you are not sure, include it.
+
+
+## Wrong audio track
+
+If the preview contains the wrong audio track, there probably was a mistake when the talk was published. Most of the time the VOC fixes the mistake pretty quickly, but we already processed the broken version. Please notify us and we will recreate the document.
+
+
+## Broken automatic transcriptions
+
+The automatic transcription is done by using a machine learning model, which sometimes produces weird results. If the automatic transcription seems off (e.g. it created a new paragraph for each word), it's probably best to tell us and let us recreate the document instead of fixing everything by hand.
 
 
 ## Misc
