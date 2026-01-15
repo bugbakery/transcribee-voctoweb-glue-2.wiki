@@ -4,7 +4,7 @@
 > [!NOTE]  
 > **Known Issues:**
 > - There is no way to edit timing information at the moment
-> - Adding paragraphs of new text in most cases won't be shown in the subtitles since the timing is derived from the previous cursor position and will overlap with the previous paragraph (we're workin on fixing this while publishing)
+> - Adding paragraphs of new text in most cases won't be shown in the subtitles since the timing is derived from the previous cursor position and will overlap with the previous paragraph (we're working on fixing this while publishing)
 > - **Do not copy and paste text**, since timing information is currently copied as well
 
 
@@ -18,7 +18,7 @@ At the moment, the process looks like this:
 6. When you want to stop correcting, you click "Finish work" and
     - enter the time up to which the transcript is corrected (MM:SS or HH:MM:SS) and click `Ok`
     - or choose `Until the end` when the correction of the whole talk is finished (state: done)
-7. When the whole talk is corrected, you can hit `Publish`
+7. When the whole talk is corrected, you can hit `Publish`, which uploads the transcript to the talk on https://media.ccc.de. Please note, that it can take a couple of moments for the new version to be visible to you due to caching.
 
 If you want to fix a mistake in already published subtitles, you start with step 4 and claim a talk with the state `done`.
 
@@ -27,6 +27,9 @@ If you want to fix a mistake in already published subtitles, you start with step
 
 subtitles.bugbakery.org was intended for subtitling during congress. To allow you to also subtitle outside of congress we will create an account for you if you write an email to [subtitles@bugbakery.org](mailto:subtitles@bugbakery.org?subject=Account%20for%20subtitles.bugbakery.org&body=Hi,%20I%20would%20like%20to%20create%20subtitles.%20My%20preferred%20username%20is:%20) and include your preferred username.
 
+## Contact
+
+The easiest way to contact us is via our matrix room on hackint: https://matrix.to/#/#subtitles2:hackint.org. This is also available via IRC as channel `#subtitles2` on irc.hacking.org. Furthermore you can reach us via [subtitles@bugbakery.org](mailto:subtitles@bugbakery.org).
 
 ## Line breaks / Paragraphs
 
