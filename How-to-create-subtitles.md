@@ -23,6 +23,11 @@ At the moment, the process looks like this:
 If you want to fix a mistake in already published subtitles, you start with step 4 and claim a talk with the state `done`.
 
 
+## Login
+
+To get an account for https://subtitles.bugbakery.org please write an email to subtitles@bugbakery.org and name your preferred username.
+
+
 ## Line breaks / Paragraphs
 
 > [!NOTE]
