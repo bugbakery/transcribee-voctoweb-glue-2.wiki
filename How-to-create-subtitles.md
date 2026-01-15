@@ -15,7 +15,7 @@ At the moment, the process looks like this:
 3. transcribee creates a draft transcription
 4. You go to https://subtitles.bugbakery.org and claim a talk with the state `needs correction` or `partially corrected`
 5. You correct the draft in transcribee using the `Open Editor` button
-6. When you want to stop correcting, you click "Finish work" and
+6. When you want to stop correcting, you click `Finish work` and
     - enter the time up to which the transcript is corrected (MM:SS or HH:MM:SS) and click `Ok`
     - or choose `Until the end` when the correction of the whole talk is finished (state: done)
 7. When the whole talk is corrected, you can hit `Publish`, which uploads the transcript to the talk on https://media.ccc.de. Please note, that it can take a couple of moments for the new version to be visible to you due to caching.
