@@ -18,7 +18,7 @@ At the moment, the process looks like this:
 6. When you want to stop correcting, you click "Finish work" and
     - enter the time up to which the transcript is corrected (MM:SS or HH:MM:SS) and click `Ok`
     - or choose `Until the end` when the correction of the whole talk is finished (state: done)
-7. When the whole talk, you can hit `Publish`
+7. When the whole talk is corrected, you can hit `Publish`
 
 If you want to fix a mistake in already published subtitles, you start with step 4 and claim a talk with the state `done`.
 
