@@ -25,7 +25,7 @@ If you want to fix a mistake in already published subtitles, you start with step
 
 ## Login
 
-To get an account for https://subtitles.bugbakery.org please write an email to subtitles@bugbakery.org and name your preferred username.
+subtitles.bugbakery.org was intended for subtitling during congress. To allow you to also subtitle outside of congress we will create an account for you if you write an email to [subtitles@bugbakery.org](mailto:subtitles@bugbakery.org?subject=Account%20for%20subtitles.bugbakery.org) and include your preferred username.
 
 
 ## Line breaks / Paragraphs
