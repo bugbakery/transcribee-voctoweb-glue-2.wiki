@@ -29,7 +29,7 @@ subtitles.bugbakery.org was intended for subtitling during congress. To allow yo
 
 ## Contact
 
-The easiest way to contact us is via our matrix room on hackint: https://matrix.to/#/#subtitles2:hackint.org. This is also available via IRC as channel `#subtitles2` on irc.hacking.org. Furthermore you can reach us via [subtitles@bugbakery.org](mailto:subtitles@bugbakery.org).
+The easiest way to contact us is via our matrix room on hackint: https://matrix.to/#/#subtitles:hackint.org. This is also available via IRC as channel `#subtitles` on irc.hacking.org. Furthermore you can reach us via [subtitles@bugbakery.org](mailto:subtitles@bugbakery.org).
 
 ## Line breaks / Paragraphs
 
